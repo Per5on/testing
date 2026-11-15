@@ -1,4 +1,4 @@
-# BG Prices — Android testing build
+Android testing build
 
 Native Android app prototype for comparing prices in Bulgaria.
 
